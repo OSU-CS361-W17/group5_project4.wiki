@@ -1,4 +1,4 @@
-##The Card## 
+## The Card ## 
 As a user, I want an easy computer setting that controls how its ships are placed and how the firing order is conducted, so that it will be easy for me to win.
 
 ## The Conversation ## 
