@@ -1,3 +1,6 @@
+##The Card## 
+As a user, I want an easy computer setting that controls how its ships are placed and how the firing order is conducted, so that it will be easy for me to win.
+
 ## The Conversation ## 
 1. Have the ships placed at the same location each time the game is set to easy.
 2. Have the firing order the computer performs in a predictable pattern. 
