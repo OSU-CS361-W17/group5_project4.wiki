@@ -1,1 +1,1 @@
-![](group5_project4/Diagrams/Project 4 UML Class Diagram.pdf)
+[In the Diagrams Directory](https://github.com/OSU-CS361-W17/group5_project4/blob/master/Diagrams/Project%204%20UML%20Class%20Diagram.pdf)
